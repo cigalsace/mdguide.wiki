@@ -231,6 +231,7 @@ Rôle: Point de contact
 ====
 <!-- Begin @md_contact_name.md -->
 
+# md_contact_name.md
 [A compléter]
 
 <!-- End @md_contact_name.md -->
@@ -238,6 +239,7 @@ Rôle: Point de contact
 ====
 <!-- Begin @md_contact_position.md -->
 
+# md_contact_position.md
 [A compléter]
 
 <!-- End @md_contact_position.md -->
@@ -245,6 +247,7 @@ Rôle: Point de contact
 ====
 <!-- Begin @md_contact_organisation.md -->
 
+# md_contact_organisation.md
 [A compléter]
 
 <!-- End @md_contact_organisation.md -->
@@ -252,6 +255,7 @@ Rôle: Point de contact
 ====
 <!-- Begin @md_contact_tel.md -->
 
+# md_contact_tel.md
 [A compléter]
 
 <!-- End @md_contact_tel.md -->
@@ -259,6 +263,7 @@ Rôle: Point de contact
 ====
 <!-- Begin @md_contact_email.md -->
 
+#md_contact_email.md
 [A compléter]
 
 <!-- End @md_contact_email.md -->
@@ -266,6 +271,7 @@ Rôle: Point de contact
 ====
 <!-- Begin @md_contact_address.md -->
 
+# md_contact_email.md
 [A compléter]
 
 <!-- End @md_contact_address.md -->
@@ -273,6 +279,7 @@ Rôle: Point de contact
 ====
 <!-- Begin @md_contact_cp.md -->
 
+# md_contact_cp.md
 [A compléter]
 
 <!-- End @md_contact_cp.md -->
@@ -280,6 +287,7 @@ Rôle: Point de contact
 ====
 <!-- Begin @md_contact_city.md -->
 
+# md_contact_city.md
 [A compléter]
 
 <!-- End @md_contact_city.md -->
@@ -287,6 +295,15 @@ Rôle: Point de contact
 ====
 <!-- Begin @md_contact_logo_url.md -->
 
+# md_contact_logo_url.md
+[A compléter]
+
+<!-- End @md_contact_logo_url.md -->
+
+====
+<!-- Begin @md_contact_logo_text.md -->
+
+# md_contact_logo_text.md
 [A compléter]
 
 <!-- End @md_contact_logo_text.md -->
@@ -294,6 +311,7 @@ Rôle: Point de contact
 ====
 <!-- Begin @md_contact_role.md -->
 
+# md_contact_role.md
 [A compléter]
 
 <!-- End @md_contact_role.md -->
@@ -340,6 +358,7 @@ Version du standard : « 2003/Cor.1 :2006 »
 ====
 <!-- Begin @md_standardversion.md -->
 
+# md_standardversion.md
 [A compléter]
 
 <!-- End @md_standardversion.md -->
@@ -441,22 +460,30 @@ Illustration : « http://www. ... »
 <!-- End @data_browsegraphics.md -->
 
 ====
-<!-- Begin @data_browsegraphic_url.md -->
+<!-- Begin @md_standardversion.md -->
+
+md_standardversion.md
 
 <!-- End @data_browsegraphic_url.md -->
 
 ====
 <!-- Begin @data_browsegraphic_description.md -->
 
+data_browsegraphic_description.md
+
 <!-- End @data_browsegraphic_description.md -->
 
 ====
 <!-- Begin @data_browsegraphic_type.md -->
 
+data_browsegraphic_type.md
+
 <!-- End @data_browsegraphic_type.md -->
 
 ====
 <!-- Begin @data_browsegraphic_image.md -->
+
+data_browsegraphic_image.md
 
 <!-- End @data_browsegraphic_image.md -->
 
@@ -873,6 +900,7 @@ Le rôle, indispensable avec comme valeur par défaut « Point de contact »
 ====
 <!-- Begin @data_contact_name.md -->
 
+# data_contact_name
 [A compléter]
 
 <!-- End @data_contact_name.md -->
@@ -880,6 +908,7 @@ Le rôle, indispensable avec comme valeur par défaut « Point de contact »
 ====
 <!-- Begin @data_contact_position.md -->
 
+# data_contact_position
 [A compléter]
 
 <!-- End @data_contact_position.md -->
@@ -887,6 +916,7 @@ Le rôle, indispensable avec comme valeur par défaut « Point de contact »
 ====
 <!-- Begin @data_contact_organisation.md -->
 
+# data_contact_organisation
 [A compléter]
 
 <!-- End @data_contact_organisation.md -->
@@ -894,6 +924,7 @@ Le rôle, indispensable avec comme valeur par défaut « Point de contact »
 ====
 <!-- Begin @data_contact_tel.md -->
 
+# data_contact_tel
 [A compléter]
 
 <!-- End @data_contact_tel.md -->
@@ -901,6 +932,7 @@ Le rôle, indispensable avec comme valeur par défaut « Point de contact »
 ====
 <!-- Begin @data_contact_email.md -->
 
+# data_contact_email
 [A compléter]
 
 <!-- End @data_contact_email.md -->
@@ -908,6 +940,7 @@ Le rôle, indispensable avec comme valeur par défaut « Point de contact »
 ====
 <!-- Begin @data_contact_address.md -->
 
+# data_contact_address
 [A compléter]
 
 <!-- End @data_contact_address.md -->
@@ -915,6 +948,7 @@ Le rôle, indispensable avec comme valeur par défaut « Point de contact »
 ====
 <!-- Begin @data_contact_cp.md -->
 
+# data_contact_cp
 [A compléter]
 
 <!-- End @data_contact_cp.md -->
@@ -922,6 +956,7 @@ Le rôle, indispensable avec comme valeur par défaut « Point de contact »
 ====
 <!-- Begin @data_contact_city.md -->
 
+# data_contact_city
 [A compléter]
 
 <!-- End @data_contact_city.md -->
@@ -929,6 +964,7 @@ Le rôle, indispensable avec comme valeur par défaut « Point de contact »
 ====
 <!-- Begin @data_contact_logo_url.md -->
 
+# data_contact_logo_url
 [A compléter]
 
 <!-- End @data_contact_logo_text.md -->
@@ -936,6 +972,7 @@ Le rôle, indispensable avec comme valeur par défaut « Point de contact »
 ====
 <!-- Begin @data_contact_role.md -->
 
+# data_contact_role
 [A compléter]
 
 <!-- End @data_contact_role.md -->
@@ -945,7 +982,7 @@ Le rôle, indispensable avec comme valeur par défaut « Point de contact »
 
 # Référence géographique de la donnée
 
-
+<!-- End @todo.md -->
 ====
 <!-- Begin @data_geographicextents.md -->
 
